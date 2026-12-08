@@ -374,7 +374,7 @@ class NeonLoadingAnimation {
 }
 
 // 报名表提交到金山文档多维表的 webhook 地址
-const RSVP_WEBHOOK_URL = 'https://www.kdocs.cn/chatflow/api/v2/func/webhook/PLACEHOLDER';
+const RSVP_WEBHOOK_URL = 'https://www.kdocs.cn/chatflow/api/v2/func/webhook/3NC2pZkH3gSdoUpo7fRWHhvtKpH';
 
 // 初始化应用
 document.addEventListener('DOMContentLoaded', () => {
