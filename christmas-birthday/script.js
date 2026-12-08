@@ -378,8 +378,8 @@ const RSVP_WEBHOOK_URL = 'https://www.kdocs.cn/chatflow/api/v2/func/webhook/3NC2
 
 // 初始化应用
 document.addEventListener('DOMContentLoaded', () => {
-    // 生日派对 2026年12月25日22:00
-    const targetDate = '2026-12-25T22:00:00';
+    // 生日派对 2026年12月26日（周六）19:00
+    const targetDate = '2026-12-26T19:00:00';
 
     new NeonLoadingAnimation();
     new NeonCountdownTimer(targetDate);
