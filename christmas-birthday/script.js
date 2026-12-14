@@ -376,6 +376,20 @@ class NeonLoadingAnimation {
 // 报名表提交到金山文档多维表的 webhook 地址
 const RSVP_WEBHOOK_URL = 'https://www.kdocs.cn/chatflow/api/v2/func/webhook/3NC2pZkH3gSdoUpo7fRWHhvtKpH';
 
+// 信息行字号自适应：窄屏自动缩小，保证每行不换行
+function fitInfoLines() {
+    document.querySelectorAll('.info-line').forEach(el => {
+        let size = 18;
+        el.style.fontSize = size + 'px';
+        while (el.scrollWidth > el.clientWidth && size > 9) {
+            size -= 0.5;
+            el.style.fontSize = size + 'px';
+        }
+    });
+}
+window.addEventListener('resize', fitInfoLines);
+window.addEventListener('load', fitInfoLines);
+
 // 初始化应用
 document.addEventListener('DOMContentLoaded', () => {
     // 生日派对 2026年12月26日（周六）21:00
@@ -388,6 +402,9 @@ document.addEventListener('DOMContentLoaded', () => {
     new NeonGridAnimation();
     new MottoTextAnimation();
     new EnhancedGlitchManager();
+
+    fitInfoLines();
+    setTimeout(fitInfoLines, 3500);
 });
 
 // 添加CSS动画
